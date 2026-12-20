@@ -7,5 +7,5 @@ github:
 conda_build:
   pkg_format: '2'
 bot:
-  automerge: 'migration'
-  inspection: update-grayskull
+  automerge: migration
+  inspection: update
